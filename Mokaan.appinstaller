@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppInstaller xmlns="http://schemas.microsoft.com/appx/appinstaller/2018"
+    Uri="https://gerardo-duarte.github.io/mokaan-instalador/Mokaan.appinstaller" Version="0.4.1.19">
+  <MainPackage Name="Mokaan.Nukul"
+      Version="0.4.1.19"
+      Publisher="CN=Mokaan"
+      Uri="https://gerardo-duarte.github.io/mokaan-instalador/Mokaan.msix"
+      ProcessorArchitecture="x64" />
+  <UpdateSettings>
+    <OnLaunch HoursBetweenUpdateChecks="0" UpdateBlocksActivation="true" ShowPrompt="true" />
+    <AutomaticBackgroundTask />
+    <ForceUpdateFromAnyVersion>true</ForceUpdateFromAnyVersion>
+  </UpdateSettings>
+</AppInstaller>
